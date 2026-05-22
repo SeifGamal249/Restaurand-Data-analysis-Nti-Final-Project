@@ -1,0 +1,64 @@
+customer_id,first_name,last_name,age,gender,email,city,registration_date,loyalty_member
+CUST001,  Mia  ,Davis,40,Male,customer1@email.com,Pariis,25/12/2021,Yes
+CUST002,Ava,Wilson,31,Female,customer2@email.com,Lisbon,18/08/2021,No
+CUST004,Harper,Jones,33,Male,customer4@email.com,Lisbon,12/03/2021,Yes
+CUST006,Avery,White,24,Female,customer6@email.com,Lisbon,11/02/2021,No
+CUST007,Benjamin,Taylor,40,Male,customer7@email.com,Paris,01/02/2021,No
+CUST008,Daniel,Williams,53,Female,customer8@email.com,London,11/09/2021,Yes
+CUST009,Emma,Smith,44,Female,customer9@email.com,Madrid,24/07/2021,No
+CUST010,Mia,White,57,Female,customer10@email.com,Madrid,21/01/2021,No
+CUST011,Benjamin,Walker,65,Male,customer11@email.com,Madrid,29/09/2022,Yes
+CUST012,James,Lewis,27,Male,customer12@email.com,Unknown,06/06/2021,No
+CUST013,Benjamin,Brown,33,Female,customer13@email.com,Madrid,02/09/2021,Yes
+CUST014,Ethan,Williams,28,Male,customer14@email.com,Madrid,10/05/2021,No
+CUST016,Sofia,Miller,44,Female,customer16@email.com,Berlin,17/11/2022,No
+CUST017,Sofia,Martin,19,Female,customer@@email.com,Berlin,28/04/2021,No
+CUST018,  Lucas  ,Wilson,29,Male,customer18@email.com,Lisbon,01/08/2022,No
+CUST019,  Amelia  ,Jones,65,Female,customer19@email.com,Paris,12/08/2021,Yes
+CUST021,Jack,Williams,44,Male,notanemail,Berlin,20/09/2021,Yes
+CUST022,Elizabeth,Davis,60,Female,customer22@email.com,London,13/01/2022,Yes
+CUST024,Evelyn,Moore,33,Male,customer24@email.com,Berlin,13/09/2022,No
+CUST025,Emily,Garcia,35,Female,customer25@email.com,Berlin,14/09/2022,Yes
+CUST027,Harper,Thompson,62,Female,customer27@email.com,berLIN,17/06/2021,No
+CUST029,Noah,Walker,42,Female,customer29@email.com,Berlin,21/04/2021,Yes
+CUST031,Noah,Smith,48,Female,customer31@email.com,London,27/01/2021,No
+CUST032,Emma,Thompson,32,Female,customer32@email.com,Lisbon,16/11/2021,Yes
+CUST033,Alexander,Moore,30,Male,customer33@email.com,Lisbon,13/08/2022,No
+CUST034,Elizabeth,Brown,47,Female,customer34@email.com,Berlin,25/11/2022,Yes
+CUST035,Evelyn,Jones,40,Female,customer35@email.com,madrid ,20/01/2022,No
+CUST036,Emma,Wilson,37,Male,customer36@email.com,Paris,11/02/2022,No
+CUST037,Elizabeth,Brown,32,Male,customer37@email.com,Paris,23/07/2021,No
+CUST038,William,Brown,32,Female,customer38@email.com,Paris,19/03/2021,No
+CUST039,Emma,Thompson,19,Male,customer39@email.com,Madrid,30/08/2022,No
+CUST040,  Emma  ,Jones,60,Male,customer40@email.com,Berlin,05/10/2022,No
+CUST041,Alexander,Wilson,30,Male,customer41@email.com,Madrid,06/09/2021,No
+CUST042,Harper,Moore,43,Male,customer42@email.com,Lisbon,15/04/2021,No
+CUST043,  Henry  ,Walker,39,Male,customer43@email.com,Berlin,05/11/2021,No
+CUST044,Ella,Miller,35,Male,customer44@email.com,Berlin,02/12/2022,No
+CUST045,Avery,Taylor,22,Female,customer45@email.com,London,07/09/2022,No
+CUST046,Henry,Miller,35,Male,  customer5@email.com ,Berlin,04/05/2021,Yes
+CUST047,Mia,Wilson,40,Female,customer47@email.com,madrid ,03/08/2022,Yes
+CUST048,Emma,Martin,59,Female,customer48@email.com,Berlin,12/02/2021,Yes
+CUST051,Avery,Johnson,61,Female,customer51@email.com,Madrid,15/03/2022,Yes
+CUST053,Luca,Jackson,39,Male,customer53@email.com,Paris,15/01/2022,Yes
+CUST055,Luca,Johnson,25,Male,customer55@email.com,madrid ,03/06/2022,No
+CUST056,Emily,Smith,34,Male,customer56@email.com,Paris,26/10/2022,No
+CUST057,Avery,Taylor,29,Female,customer57@email.com,Paris,16/12/2021,Yes
+CUST058,Isabella,Jones,55,Male,customer58@email.com,London,13/01/2021,Yes
+CUST059,Benjamin,Wilson,34,Male,customer59@email.com,London,07/03/2022,No
+CUST060,Sofia,Garcia,20,Female,customer60@email.com,Berlin,17/05/2022,Yes
+CUST061,Daniel,White,24,Male,customer61@email.com,Madrid,19/04/2021,No
+CUST062,Alexander,Thompson,56,Male,customer62@email.com,Berlin,20/03/2022,Yes
+CUST064,Alexander,Thompson,40,Female,customer64@email.com,London,13/10/2022,Yes
+CUST066,Emma,Brown,38,Female,customer66@email.com,Berlin,06/06/2021,No
+CUST067,Abigail,Williams,45,Female,customer67@email.com,Lisbon,22/03/2022,Yes
+CUST068,Luca,Jones,56,Female,customer68@email.com,Unknown,30/06/2021,Yes
+CUST069,Ava,Thompson,50,Female,customer69@email.com,Unknown,19/06/2022,No
+CUST070,Emily,Johnson,25,Female,customer70@email.com,Lisbon,29/10/2022,Yes
+CUST071,Alexander,Anderson,42,Male,customer71@email.com,Lisbon,04/10/2021,No
+CUST072,Alexander,Lewis,54,Female,customer72@email.com,berLIN,23/09/2022,Yes
+CUST073,Henry,Thompson,30,Female,customer73@email.com,Lisbon,06/07/2022,Yes
+CUST074,William,Jones,34,Female,customer74@email.com,Berlin,11/05/2022,No
+CUST075,Ella,Jackson,20,Male,customer75@email.com,Lisbon,22/04/2022,No
+CUST076,Ethan,Jones,63,Female,customer76@email.com,London,23/03/2022,No
+CUST078,Emily,Moore,18,Male,customer78@email.com,London,02/10/2021,No
